@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://portfolio-azul.netlify.app/sitemap.xml
+Sitemap: https://azul-vrg9.netlify.app/sitemap.xml
